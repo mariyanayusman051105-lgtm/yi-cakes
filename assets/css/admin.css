@@ -1,0 +1,586 @@
+
+/* =========================
+   GLOBAL STYLE
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFF6F3;
+    color: #633C48;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =========================
+   ADMIN LAYOUT
+========================= */
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+.sidebar {
+    width: 185px;
+    background: #803F57;
+    color: #FFFFFF;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 12px;
+    flex-shrink: 0;
+}
+
+.sidebar-logo {
+    text-align: center;
+    margin-bottom: 35px;
+    font-family: Georgia, serif;
+}
+
+.sidebar-logo h2 {
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.sidebar-logo span {
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.sidebar-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.sidebar-menu a,
+.sidebar-bottom a {
+    display: block;
+    padding: 11px 12px;
+    font-size: 12px;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.sidebar-menu a:hover,
+.sidebar-menu a.active {
+    background: #D9638C;
+    color: #FFFFFF;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+}
+
+.sidebar-bottom a:hover {
+    background: #D9638C;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.topbar {
+    height: 65px;
+    background: #FFFFFF;
+    border-bottom: 1px solid #F0E3E5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+}
+
+.breadcrumb {
+    font-size: 11px;
+    color: #9D7C86;
+}
+
+.admin-profile {
+    font-size: 12px;
+    color: #804057;
+}
+
+.content {
+    padding: 30px;
+}
+
+.page-heading {
+    margin-bottom: 25px;
+}
+
+.page-heading h1 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #71394E;
+    margin-bottom: 7px;
+}
+
+.page-heading p {
+    font-size: 12px;
+    color: #A58B91;
+}
+
+/* =========================
+   STATISTIC CARDS
+========================= */
+.stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.stat-card {
+    background: #FFFFFF;
+    border: 1px solid #F2E5E8;
+    border-radius: 7px;
+    padding: 20px;
+}
+
+.stat-card p {
+    font-size: 11px;
+    color: #987D86;
+    margin-bottom: 12px;
+}
+
+.stat-card h2 {
+    font-size: 22px;
+    color: #7F3F57;
+}
+
+/* =========================
+   SALES CHART
+========================= */
+.chart-card {
+    background: #FFFFFF;
+    border: 1px solid #F2E5E8;
+    border-radius: 7px;
+    padding: 22px;
+    margin-bottom: 18px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h3 {
+    font-size: 14px;
+    color: #71394E;
+}
+
+.section-heading span {
+    font-size: 10px;
+    color: #A58B91;
+}
+
+.chart-container {
+    display: flex;
+    height: 250px;
+    gap: 12px;
+}
+
+.chart-y-labels {
+    width: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 9px;
+    color: #A58B91;
+    text-align: right;
+    padding-bottom: 25px;
+}
+
+.chart-area {
+    flex: 1;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.chart-grid {
+    position: absolute;
+    inset: 0 0 25px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.chart-grid span {
+    border-top: 1px solid #F1E7EA;
+}
+
+.sales-chart {
+    position: relative;
+    width: 100%;
+    height: 225px;
+    z-index: 1;
+}
+
+.chart-days {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    color: #A58B91;
+}
+
+/* =========================
+   NOTIFICATION
+========================= */
+.notification-card {
+    background: #FFFFFF;
+    border: 1px solid #F2E5E8;
+    border-radius: 7px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.notification-card p {
+    font-size: 11px;
+    color: #987D86;
+}
+
+.notification-icon {
+    color: #D9638C;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 900px) {
+    .stat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sidebar {
+        width: 130px;
+        padding: 20px 8px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .stat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-card h2 {
+        font-size: 19px;
+    }
+}
+
+
+
+/* =========================
+   PRODUCT MANAGEMENT
+========================= */
+
+.product-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    gap: 15px;
+}
+
+.btn-add {
+    background: #D9638C;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.product-filter {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.product-filter input,
+.product-filter select {
+    padding: 11px 13px;
+    border: 1px solid #EBD9DE;
+    border-radius: 5px;
+    background: white;
+    color: #704454;
+    font-size: 12px;
+    outline: none;
+}
+
+.product-filter input {
+    flex: 1;
+}
+
+.table-card {
+    background: white;
+    border: 1px solid #F0E3E5;
+    border-radius: 7px;
+    padding: 20px;
+    overflow-x: auto;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 12px;
+    min-width: 650px;
+}
+
+.product-table thead {
+    background: #FCEEF3;
+    color: #783D53;
+}
+
+.product-table th {
+    padding: 14px 12px;
+}
+
+.product-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #F4E9EC;
+    color: #80646D;
+}
+
+.product-table strong {
+    color: #704454;
+}
+
+.status {
+    padding: 5px 9px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.available {
+    background: #E6F4EA;
+    color: #39834E;
+}
+
+.empty {
+    background: #FCE5E5;
+    color: #C34C4C;
+}
+
+.action-buttons {
+    white-space: nowrap;
+}
+
+.btn-edit,
+.btn-delete {
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+    cursor: pointer;
+    margin-right: 4px;
+}
+
+.btn-edit {
+    background: #FFF0D9;
+    color: #B77927;
+    border: 1px solid #F4D8AA;
+}
+
+.btn-delete {
+    background: #FCE6E6;
+    color: #C34C4C;
+    border: 1px solid #F2CACA;
+}
+
+.table-footer {
+    font-size: 11px;
+    color: #A58B91;
+    margin-top: 18px;
+}
+
+@media (max-width: 600px) {
+    .product-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .product-filter {
+        flex-direction: column;
+    }
+}
+
+
+/* =========================
+   ORDER MANAGEMENT
+========================= */
+
+.order-filters {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.filter-btn {
+    background: #FFFFFF;
+    color: #896775;
+    border: 1px solid #EBD9DE;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: #D9638C;
+    color: #FFFFFF;
+    border-color: #D9638C;
+}
+
+.order-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.order-status.pending {
+    background: #FFF0D9;
+    color: #B77927;
+}
+
+.order-status.diproses {
+    background: #E7EDFF;
+    color: #536BB5;
+}
+
+.order-status.selesai {
+    background: #E6F4EA;
+    color: #39834E;
+}
+
+
+/* =========================
+   CUSTOMER MANAGEMENT
+========================= */
+
+.customer-summary {
+    display: grid;
+    grid-template-columns: minmax(200px, 250px);
+    margin-bottom: 20px;
+}
+
+.customer-summary .stat-card {
+    border-left: 4px solid #D9638C;
+}
+
+.customer-summary .stat-card h2 {
+    font-size: 25px;
+}
+
+#customerTable td {
+    white-space: nowrap;
+}
+
+#customerTable td:nth-child(4) {
+    white-space: normal;
+}
+
+@media (max-width: 600px) {
+    .customer-summary {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================
+   SALES REPORT
+========================= */
+
+.report-filter {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.report-filter label {
+    font-size: 12px;
+    color: #80646D;
+}
+
+.report-filter select {
+    padding: 10px 13px;
+    border: 1px solid #EBD9DE;
+    border-radius: 5px;
+    background: #FFFFFF;
+    color: #704454;
+    font-size: 12px;
+    outline: none;
+}
+
+.report-filter .btn-add {
+    margin-left: auto;
+}
+
+.report-title {
+    margin-top: 30px;
+    margin-bottom: 18px;
+}
+
+.report-title h2 {
+    font-size: 19px;
+    color: #71394E;
+    margin-bottom: 7px;
+}
+
+@media print {
+    .sidebar,
+    .topbar,
+    .report-filter,
+    .product-filter {
+        display: none !important;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .content {
+        padding: 10px;
+    }
+
+    body {
+        background: white;
+    }
+
+    .stat-card,
+    .table-card {
+        break-inside: avoid;
+    }
+}

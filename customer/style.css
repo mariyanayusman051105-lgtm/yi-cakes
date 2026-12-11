@@ -1,0 +1,120 @@
+/* Design System YI Cakes — dari PPT slide 14
+   Primary Pink #D6688A | Soft Pink #F8CDDA
+   Background #FFF6F2 | Surface #FFFFFF | Text #7A2F41
+   Heading: Playfair Display | Body: Poppins
+*/
+
+:root {
+  --pink: #D6688A;
+  --soft-pink: #F8CDDA;
+  --bg: #FFF6F2;
+  --white: #FFFFFF;
+  --text: #7A2F41;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a { color: var(--text); text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--white);
+}
+.logo { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; color: var(--pink); }
+.navbar nav a { margin-left: 20px; font-weight: 500; }
+.navbar nav a.active { color: var(--pink); }
+
+/* Tombol */
+.btn, .btn-kecil {
+  display: inline-block;
+  background: var(--pink);
+  color: var(--white);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-family: 'Poppins', sans-serif;
+}
+.btn-outline {
+  display: inline-block;
+  border: 2px solid var(--pink);
+  color: var(--pink);
+  padding: 8px 18px;
+  border-radius: 20px;
+  margin-left: 10px;
+}
+.btn-keranjang { background: var(--soft-pink); padding: 8px 14px; border-radius: 20px; }
+
+/* Hero */
+.hero {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  padding: 48px 32px;
+}
+.hero-text { flex: 1; }
+.hero-text h1 { font-size: 42px; margin: 0 0 16px; }
+.hero-img { flex: 1; }
+.hero-img img { border-radius: 20px; }
+
+/* Section umum */
+section { padding: 32px; }
+section h2 { text-align: center; font-size: 32px; }
+.subtitle { text-align: center; }
+
+/* Grid */
+.grid-3, .grid-produk {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+.card-keunggulan, .produk {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 16px;
+}
+.produk img { border-radius: 12px; }
+.harga { font-weight: 600; color: var(--pink); font-size: 18px; }
+.stok { color: green; }
+
+/* Filter */
+.filter { text-align: center; margin: 20px 0; }
+.filter button {
+  background: var(--white);
+  border: 1px solid var(--pink);
+  color: var(--pink);
+  padding: 8px 16px;
+  border-radius: 20px;
+  margin: 4px;
+  cursor: pointer;
+}
+.filter button.active { background: var(--pink); color: var(--white); }
+
+/* Testimoni & footer */
+.testimoni { background: var(--soft-pink); text-align: center; }
+.testimoni span { display: block; margin-top: 8px; }
+footer { background: var(--white); text-align: center; padding: 24px; }
+
+/* Responsive: di HP jadi 1 kolom */
+@media (max-width: 700px) {
+  .hero { flex-direction: column; }
+  .grid-3, .grid-produk { grid-template-columns: 1fr; }
+  .navbar { flex-direction: column; gap: 12px; }
+}

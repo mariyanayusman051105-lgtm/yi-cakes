@@ -1,20 +1,8 @@
-
 <?php
-$host = "localhost";
-$username = "root";
-$password = "";
-$database = "yi_cakes";
+require_once __DIR__ . '/database.php';
 
-$conn = mysqli_connect(
-    $host,
-    $username,
-    $password,
-    $database
-);
-
+$conn = mysqli_connect($host, $username, $password, $database);
 if (!$conn) {
-    die("Koneksi database gagal: " . mysqli_connect_error());
+    die('Koneksi database gagal: ' . mysqli_connect_error());
 }
-
-mysqli_set_charset($conn, "utf8mb4");
-?>
+mysqli_set_charset($conn, 'utf8mb4');

@@ -584,3 +584,394 @@ a {
         break-inside: avoid;
     }
 }
+
+
+/* FORM KATEGORI DATABASE */
+
+.category-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.form-title {
+    font-size: 15px;
+    color: #71394E;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    margin-bottom: 8px;
+    color: #704454;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #EBD9DE;
+    border-radius: 5px;
+    outline: none;
+    font-size: 12px;
+}
+
+.form-group input:focus {
+    border-color: #D9638C;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+    align-items: center;
+}
+
+.form-actions button {
+    width: auto;
+}
+
+.btn-cancel {
+    padding: 10px 16px;
+    background: #EEEEEE;
+    color: #666666;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+.alert-success {
+    background: #E6F4EA;
+    color: #39834E;
+    padding: 12px 15px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-bottom: 18px;
+}
+
+.action-buttons a {
+    display: inline-block;
+    text-decoration: none;
+}
+
+@media (max-width: 600px) {
+    .category-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FORM PRODUK */
+.product-form-card {
+    padding: 25px;
+    margin-top: 20px;
+}
+
+.category-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #713b50;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #e5bdcc;
+    border-radius: 8px;
+    outline: none;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #bd6c8b;
+}
+
+.form-group small {
+    color: #888;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.btn-cancel {
+    display: inline-block;
+    padding: 11px 18px;
+    background: #eeeeee;
+    color: #555;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.alert-success,
+.alert-error {
+    padding: 13px 16px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+}
+
+.alert-success {
+    background: #e5f6e9;
+    color: #26743b;
+}
+
+.alert-error {
+    background: #fde8e8;
+    color: #a52a2a;
+}
+
+.product-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.product-thumbnail {
+    width: 48px;
+    height: 48px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.action-buttons form {
+    display: inline-block;
+}
+
+@media (max-width: 768px) {
+    .category-form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* STATUS PESANAN */
+.order-status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.order-status.pending {
+    background: #fff0d5;
+    color: #a66b13;
+}
+
+.order-status.processing {
+    background: #e3efff;
+    color: #3269a8;
+}
+
+.order-status.completed {
+    background: #e1f5e7;
+    color: #287943;
+}
+
+.order-status.cancelled {
+    background: #fde5e5;
+    color: #b33b3b;
+}
+
+
+/* DETAIL PESANAN */
+.order-detail-card {
+    padding: 24px;
+    margin-bottom: 22px;
+}
+
+.order-detail-card h2 {
+    color: #713b50;
+    margin-bottom: 18px;
+}
+
+.order-detail-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.order-detail-heading h2 {
+    margin-bottom: 6px;
+}
+
+.order-detail-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+.order-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.order-information h3 {
+    color: #713b50;
+    margin-bottom: 15px;
+}
+
+.order-information p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #666;
+}
+
+.order-information strong {
+    color: #713b50;
+}
+
+.order-detail-card .form-group {
+    max-width: 400px;
+}
+
+.order-detail-card tfoot td {
+    padding: 15px 10px;
+    border-top: 1px solid #ead9df;
+}
+
+@media (max-width: 768px) {
+    .order-information-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .order-detail-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* DETAIL PELANGGAN */
+.customer-detail-card {
+    padding: 25px;
+    margin-bottom: 22px;
+}
+
+.customer-detail-card h2 {
+    color: #713b50;
+    margin-bottom: 22px;
+}
+
+.customer-information-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.customer-information-grid label {
+    display: block;
+    color: #999;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.customer-information-grid p {
+    color: #713b50;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .customer-information-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* LAPORAN */
+.report-filter-card {
+    padding: 22px;
+    margin-bottom: 22px;
+}
+
+.report-filter-card h3 {
+    color: #713b50;
+    margin-bottom: 18px;
+}
+
+.report-filter-form {
+    display: flex;
+    align-items: flex-end;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.report-filter-form .form-group {
+    flex: 1;
+    min-width: 180px;
+}
+
+.report-filter-form input {
+    padding: 11px 13px;
+    border: 1px solid #e5bdcc;
+    border-radius: 8px;
+    width: 100%;
+}
+
+.report-income-card {
+    padding: 24px;
+    margin-bottom: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.report-income-card h3 {
+    color: #713b50;
+    margin-bottom: 7px;
+}
+
+.report-income-card p {
+    color: #999;
+    font-size: 13px;
+}
+
+.report-income-card h1 {
+    color: #a34e70;
+}
+
+.report-table-heading {
+    margin-bottom: 20px;
+}
+
+.report-table-heading h2 {
+    color: #713b50;
+    margin-bottom: 7px;
+}
+
+.report-table-heading p {
+    color: #999;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .report-income-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .report-filter-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

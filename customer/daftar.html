@@ -4,60 +4,140 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Daftar Customer — YI Cakes</title>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      font-family: Poppins, Arial, sans-serif;
+      color: #7a2f41;
+      background: #eeb0c4 url("images/bg login.jpg") center / cover no-repeat fixed;
+    }
+
+    .box {
+      width: min(420px, 100%);
+      padding: 28px 36px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, .88);
+      box-shadow: 0 18px 45px rgba(122, 47, 65, .2);
+      text-align: center;
+    }
+
+    .brand {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: #a94364;
+    }
+
+    h1 {
+      margin: 0;
+      font: 700 48px 'Comic Neue', cursive;
+      color: #d6336c;
+    }
+
+    .note {
+      margin: 0 0 18px;
+      font-size: 13px;
+      color: #9b6976;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 10px;
+      text-align: left;
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    input {
+      width: 100%;
+      margin-top: 4px;
+      padding: 10px 14px;
+      border: 2px solid #f8cdda;
+      border-radius: 10px;
+      outline: 0;
+      font: 13px Poppins, sans-serif;
+    }
+
+    input:focus { border-color: #d6336c; }
+
+    button {
+      width: 100%;
+      padding: 13px;
+      border: 0;
+      border-radius: 10px;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(90deg, #d6286c, #e94b8a);
+      font: 600 14px Poppins, sans-serif;
+    }
+
+    .form-error {
+      min-height: 18px;
+      margin: 0 0 8px;
+      color: #b54444;
+      font-size: 12px;
+    }
+
+    .links {
+      margin: 12px 0 0;
+      font-size: 12px;
+    }
+
+    a {
+      color: #d6286c;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
 </head>
 <body>
 
-  <!-- Navbar -->
-  <header class="navbar">
-    <a class="logo" href="index.html">YI <span>Cakes</span></a>
-    <nav>
-      <a href="index.html">Beranda</a>
-      <a href="katalog.html">Our Cakes</a>
-    </nav>
-  </header>
+  <main class="box">
+    <div class="brand">YI Cakes</div>
+    <h1>Hello</h1>
+    <p class="note">Buat akun untuk mulai pesan kue!</p>
 
-  <main class="auth-page">
-    <section class="auth-card">
-      <div class="eyebrow">Join YI Cakes</div>
-      <h1>Buat akun customer</h1>
-      <p class="auth-note">Daftar agar bisa menyimpan produk ke keranjang.</p>
+    <form id="register-form">
+      <label>
+        Nama Lengkap
+        <input name="full_name" placeholder="Masukkan nama lengkap" required>
+      </label>
 
-      <!-- Form daftar -->
-      <form id="register-form">
-        <label>
-          Nama Lengkap
-          <input name="full_name" required>
-        </label>
+      <label>
+        Username
+        <input name="username" placeholder="Buat username" required autocomplete="username">
+      </label>
 
-        <label>
-          Username
-          <input name="username" required autocomplete="username">
-        </label>
+      <label>
+        Email
+        <input name="email" type="email" placeholder="contoh@email.com" required>
+      </label>
 
-        <label>
-          Email
-          <input name="email" type="email" required>
-        </label>
+      <label>
+        No. Telepon
+        <input name="phone" type="tel" placeholder="08xxxxxxxxxx">
+      </label>
 
-        <label>
-          No. Telepon
-          <input name="phone" type="tel">
-        </label>
+      <label>
+        Password
+        <input name="password" type="password" placeholder="Minimal 6 karakter" minlength="6" required autocomplete="new-password">
+      </label>
 
-        <label>
-          Password
-          <input name="password" type="password" minlength="6" required autocomplete="new-password">
-        </label>
+      <p class="form-error" id="form-error"></p>
 
-        <p class="form-error" id="form-error"></p>
+      <button type="submit">Daftar</button>
+    </form>
 
-        <button class="btn" type="submit">Daftar</button>
-      </form>
-
-      <p class="auth-link">Sudah punya akun? <a href="login.html">Login</a></p>
-    </section>
+    <p class="links">Sudah punya akun? <a href="login.html">Masuk di sini</a></p>
+    <p class="links"><a href="index.html">← Kembali ke Beranda</a></p>
   </main>
 
   <script src="auth.js"></script>
